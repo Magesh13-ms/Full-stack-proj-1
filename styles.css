@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #1a1a1a;
+    color: #fff;
+    padding: 20px;
+}
+
+.page-radio {
+    display: none;
+}
+
+.login, .profile {
+    display: none;
+}
+
+#login-page:checked ~ .login {
+    display: block;
+}
+
+#profile-page:checked ~ .profile {
+    display: block;
+}
+
+.login-container {
+    max-width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    background: #242424;
+    border: 1px solid #333;
+}
+
+.login-container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #333;
+    background: #1a1a1a;
+    color: #fff;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #666;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.btn, .logout {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background: #333;
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.logout {
+    width: auto;
+}
+
+.btn:hover, .logout:hover {
+    background: #444;
+}
+
+.signup {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.signup a {
+    color: #888;
+    text-decoration: none;
+}
+
+.signup a:hover {
+    text-decoration: underline;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #242424;
+    border: 1px solid #333;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.navbar h1 {
+    font-size: 18px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 25px;
+    background: #242424;
+    border: 1px solid #333;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+}
+
+.profile-pic {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 50px;
+    border: 1px solid #333;
+}
+
+.header h1 {
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.title {
+    font-size: 13px;
+    color: #999;
+}
+
+.section {
+    margin-bottom: 20px;
+    padding: 20px;
+    background: #1a1a1a;
+    border: 1px solid #333;
+}
+
+.section h2 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.contact {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.contact-item {
+    padding: 10px;
+    background: #242424;
+    border: 1px solid #333;
+}
+
+.contact-item label {
+    font-size: 12px;
+    color: #999;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.contact-item p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill {
+    background: #333;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.Education {
+    background: #242424;
+    padding: 15px;
+    border: 1px solid #333;
+    margin-bottom: 12px;
+    font-size: 15px;
+    margin-bottom: 5px;
+    color: #aaa;
+    font-size: 13px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: #bbb;
+    margin: 0;
+}
